@@ -1,4 +1,6 @@
-# nopp
+<p align="center"><img src="assets/nopp.png" alt="nopp" width="128" height="128"></p>
+
+<h1 align="center">nopp</h1>
 
 **NOw Playing Post** — macOSのミュージック.appで聴いている曲を、ジャケット付きでXに投稿するためのCLIです。
 
