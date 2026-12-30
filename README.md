@@ -47,3 +47,7 @@ export PATH="$HOME/.local/bin:$PATH"
 ## 仕組み
 
 AppleScriptでミュージックから曲名、アーティスト名、アルバム名、ジャケットを取得します。投稿画面を開くときは、本文をXのWeb IntentのURLに含めるため、ブラウザの履歴に曲情報が残る場合があります。画像はMac上で長辺最大1,024ピクセルのPNGに変換し、ユーザーが貼り付けるまでXには送信しません。
+
+## ライセンス
+
+[MIT License](LICENSE) © 2026 Masayuki Katoh
